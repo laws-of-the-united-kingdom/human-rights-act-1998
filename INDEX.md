@@ -4,6 +4,8 @@
 - [preamble](other/preamble.md)
 - [Judges of the European Court of Human Rights](other/crossheading-judges-of-the-european-court-of-human-rights.md)
 - [18 · Appointment to European Court of Human Rights.](section-018.md)
+- [Parliamentary procedure](other/crossheading-parliamentary-procedure.md)
+- [19 · Statements of compatibility.](section-019.md)
 - [Supplemental](other/crossheading-supplemental.md)
 - [20 · Orders etc. under this Act.](section-020.md)
 - [21 · Interpretation, etc.](section-021.md)
