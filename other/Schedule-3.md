@@ -1,4 +1,4 @@
-## SCHEDULE 3 Part I Part II · Derogation and Reservation Derogation Reservation
+## SCHEDULE 3 Part I Part II · Derogation and Reservation Reservation
 
 Sections 14 and 15.
 

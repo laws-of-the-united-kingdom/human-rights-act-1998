@@ -2,15 +2,15 @@
 
 1 In this Act “designated derogation” means—
 
-a the United Kingdom’s derogation from Article 5(3) of the Convention; and
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-b any derogation by the United Kingdom from an Article of the Convention, or of any protocol to the Convention, which is designated for the purposes of this Act in an order made by the Secretary of State.
+any derogation by the United Kingdom from an Article of the Convention, or of any protocol to the Convention, which is designated for the purposes of this Act in an order made by the Secretary of State.
 
-2 The derogation referred to in subsection (1)(a) is set out in Part I of Schedule 3.
+2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 3 If a designated derogation is amended or replaced it ceases to be a designated derogation.
 
-4 But subsection (3) does not prevent the Secretary of State from exercising his power under subsection (1)(b) to make a fresh designation order in respect of the Article concerned.
+4 But subsection (3) does not prevent the Secretary of State from exercising his power under subsection (1) . . . to make a fresh designation order in respect of the Article concerned.
 
 5 The Secretary of State must by order make such amendments to Schedule 3 as he considers appropriate to reflect—
 

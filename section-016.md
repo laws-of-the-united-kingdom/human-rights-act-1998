@@ -2,25 +2,25 @@
 
 1 If it has not already been withdrawn by the United Kingdom, a designated derogation ceases to have effect for the purposes of this Act—
 
-a in the case of the derogation referred to in section 14(1)(a), at the end of the period of five years beginning with the date on which section 1(2) came into force;
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-b in the case of any other derogation, at the end of the period of five years beginning with the date on which the order designating it was made.
+. . ., at the end of the period of five years beginning with the date on which the order designating it was made.
 
 2 At any time before the period—
 
-a fixed by subsection (1)(a) or (b), or
+a fixed by subsection (1) . . ., or
 
 b extended by an order under this subsection,
 
 comes to an end, the Secretary of State may by order extend it by a further period of five years.
 
-3 An order under section 14(1)(b) ceases to have effect at the end of the period for consideration, unless a resolution has been passed by each House approving the order.
+3 An order under section 14(1) . . . ceases to have effect at the end of the period for consideration, unless a resolution has been passed by each House approving the order.
 
 4 Subsection (3) does not affect—
 
 a anything done in reliance on the order; or
 
-b the power to make a fresh order under section 14(1)(b).
+b the power to make a fresh order under section 14(1) . . ..
 
 5 In subsection (3) “period for consideration” means the period of forty days beginning with the day on which the order was made.
 
