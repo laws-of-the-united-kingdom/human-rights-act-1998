@@ -1,0 +1,16 @@
+# Index
+
+- [title](other/title.md)
+- [preamble](other/preamble.md)
+- [Judges of the European Court of Human Rights](other/crossheading-judges-of-the-european-court-of-human-rights.md)
+- [18 · Appointment to European Court of Human Rights.](section-018.md)
+- [Supplemental](other/crossheading-supplemental.md)
+- [20 · Orders etc. under this Act.](section-020.md)
+- [21 · Interpretation, etc.](section-021.md)
+- [22 · Short title, commencement, application and extent.](section-022.md)
+- [SCHEDULES](other/schedules.md)
+- [SCHEDULE 4 · Judicial Pensions](other/Schedule-4.md)
+- [Duty to make orders about pensions](other/Schedule-4-crossheading-duty-to-make-orders-about-pensions.md)
+- [Contributions](other/Schedule-4-crossheading-contributions.md)
+- [Amendments of other enactments](other/Schedule-4-crossheading-amendments-of-other-enactments.md)
+- [Definitions](other/Schedule-4-crossheading-definitions.md)
