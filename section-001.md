@@ -14,7 +14,7 @@ as read with Articles 16 to 18 of the Convention.
 
 3 The Articles are set out in Schedule 1.
 
-4 The Lord Chancellor may by order make such amendments to this Act as he considers appropriate to reflect the effect, in relation to the United Kingdom, of a protocol.
+4 The Secretary of State may by order make such amendments to this Act as he considers appropriate to reflect the effect, in relation to the United Kingdom, of a protocol.
 
 5 In subsection (4) “protocol” means a protocol to the Convention—
 

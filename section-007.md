@@ -34,7 +34,7 @@ b an appeal against the decision of a court or tribunal.
 
 9 In this section “rules” means—
 
-a in relation to proceedings before a court or tribunal outside Scotland, rules made by the Lord Chancellor or the Secretary of State for the purposes of this section or rules of court,
+a in relation to proceedings before a court or tribunal outside Scotland, rules made by . . . the Secretary of State for the purposes of this section or rules of court,
 
 b in relation to proceedings before a court or tribunal in Scotland, rules made by the Secretary of State for those purposes,
 

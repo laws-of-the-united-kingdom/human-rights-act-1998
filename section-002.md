@@ -16,7 +16,7 @@ whenever made or given, so far as, in the opinion of the court or tribunal, it i
 
 3 In this section “rules” means rules of court or, in the case of proceedings before a tribunal, rules made for the purposes of this section—
 
-a by the Lord Chancellor or the Secretary of State, in relation to any proceedings outside Scotland;
+a by . . . the Secretary of State, in relation to any proceedings outside Scotland;
 
 b by the Secretary of State, in relation to proceedings in Scotland; or
 

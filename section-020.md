@@ -2,11 +2,11 @@
 
 1 Any power of a Minister of the Crown to make an order under this Act is exercisable by statutory instrument.
 
-2 The power of the Lord Chancellor or the Secretary of State to make rules (other than rules of court) under section 2(3) or 7(9) is exercisable by statutory instrument.
+2 The power of . . . the Secretary of State to make rules (other than rules of court) under section 2(3) or 7(9) is exercisable by statutory instrument.
 
 3 Any statutory instrument made under section 14, 15 or 16(7) must be laid before Parliament.
 
-4 No order may be made by the Lord Chancellor or the Secretary of State under section 1(4), 7(11) or 16(2) unless a draft of the order has been laid before, and approved by, each House of Parliament.
+4 No order may be made by . . . the Secretary of State under section 1(4), 7(11) or 16(2) unless a draft of the order has been laid before, and approved by, each House of Parliament.
 
 5 Any statutory instrument made under section 18(7) or Schedule 4, or to which subsection (2) applies, shall be subject to annulment in pursuance of a resolution of either House of Parliament.
 
