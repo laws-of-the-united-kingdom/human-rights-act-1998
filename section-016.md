@@ -12,7 +12,7 @@ a fixed by subsection (1) . . ., or
 
 b extended by an order under this subsection,
 
-comes to an end, the Secretary of State may by order extend it by a further period of five years.
+comes to an end, the Lord Chancellor may by order extend it by a further period of five years.
 
 3 An order under section 14(1) . . . ceases to have effect at the end of the period for consideration, unless a resolution has been passed by each House approving the order.
 
@@ -30,4 +30,4 @@ a Parliament is dissolved or prorogued; or
 
 b both Houses are adjourned for more than four days.
 
-7 If a designated derogation is withdrawn by the United Kingdom, the Secretary of State must by order make such amendments to this Act as he considers are required to reflect that withdrawal.
+7 If a designated derogation is withdrawn by the United Kingdom, the Lord Chancellor must by order make such amendments to this Act as he considers are required to reflect that withdrawal.
