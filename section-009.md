@@ -20,7 +20,7 @@ c in such other forum as may be prescribed by rules.
 
 “court” includes a tribunal;
 
-“judge” includes a member of a tribunal, a justice of the peace and a clerk or other officer entitled to exercise the jurisdiction of a court;
+“judge” includes a member of a tribunal, a justice of the peace (or, in Northern Ireland, a lay magistrate) and a clerk or other officer entitled to exercise the jurisdiction of a court;
 
 “judicial act” means a judicial act of a court and includes an act done on the instructions, or on behalf, of a judge; and
 
