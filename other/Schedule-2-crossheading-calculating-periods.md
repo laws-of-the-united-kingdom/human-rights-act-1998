@@ -1,5 +1,11 @@
 ## Calculating periods
 
+6 In calculating any period for the purposes of this Schedule, no account is to be taken of any time during which—
+
+a Parliament is dissolved or prorogued; or
+
+b both Houses are adjourned for more than four days.
+
 7
 
 1 This paragraph applies in relation to–
