@@ -1,4 +1,4 @@
-## SCHEDULE 1 PART I Part II Part III · The Articles The Convention Rights and Freedoms The First Protocol The Sixth Protocol
+## SCHEDULE 1 PART I Part II Part 3 · The Articles The Convention Rights and Freedoms The First Protocol
 
 Section 1(3).
 
@@ -138,14 +138,8 @@ Right to free elections
 
 The High Contracting Parties undertake to hold free elections at reasonable intervals by secret ballot, under conditions which will ensure the free expression of the opinion of the people in the choice of the legislature.
 
-Article 1
+ARTICLE 1 OF THE THIRTEENTH PROTOCOL
 
 Abolition of the death penalty
 
 The death penalty shall be abolished. No one shall be condemned to such penalty or executed.
-
-Article 2
-
-Death penalty in time of war
-
-A State may make provision in its law for the death penalty in respect of acts committed in time of war or of imminent threat of war; such penalty shall be applied only in the instances laid down in the law and in accordance with its provisions. The State shall communicate to the Secretary General of the Council of Europe the relevant provisions of that law.

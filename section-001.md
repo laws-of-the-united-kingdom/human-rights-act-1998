@@ -6,7 +6,7 @@ a Articles 2 to 12 and 14 of the Convention,
 
 b Articles 1 to 3 of the First Protocol, and
 
-c Articles 1 and 2 of the Sixth Protocol,
+c Article 1 of the Thirteenth Protocol,
 
 as read with Articles 16 to 18 of the Convention.
 

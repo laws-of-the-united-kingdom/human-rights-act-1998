@@ -34,7 +34,7 @@
 - [21 · Interpretation, etc.](section-021.md)
 - [22 · Short title, commencement, application and extent.](section-022.md)
 - [SCHEDULES](other/schedules.md)
-- [Schedule 1](other/Schedule-1.md)
+- [SCHEDULE 1 PART I Part II Part 3 · The Articles The Convention Rights and Freedoms The First Protocol](other/Schedule-1.md)
 - [SCHEDULE 2 · Remedial Orders](other/Schedule-2.md)
 - [Orders](other/Schedule-2-crossheading-orders.md)
 - [Procedure](other/Schedule-2-crossheading-procedure.md)

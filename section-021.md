@@ -40,9 +40,11 @@ and includes an order or other instrument made under primary legislation (otherw
 
 “the First Protocol” means the protocol to the Convention agreed at Paris on 20th March 1952;
 
-“the Sixth Protocol” means the protocol to the Convention agreed at Strasbourg on 28th April 1983;
+. . .
 
 “the Eleventh Protocol” means the protocol to the Convention (restructuring the control machinery established by the Convention) agreed at Strasbourg on 11th May 1994;
+
+“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002;
 
 “remedial order” means an order under section 10;
 
