@@ -11,6 +11,8 @@
 - [21 · Interpretation, etc.](section-021.md)
 - [22 · Short title, commencement, application and extent.](section-022.md)
 - [SCHEDULES](other/schedules.md)
+- [SCHEDULE 2 · Remedial Orders](other/Schedule-2.md)
+- [Calculating periods](other/Schedule-2-crossheading-calculating-periods.md)
 - [SCHEDULE 4 · Judicial Pensions](other/Schedule-4.md)
 - [Duty to make orders about pensions](other/Schedule-4-crossheading-duty-to-make-orders-about-pensions.md)
 - [Contributions](other/Schedule-4-crossheading-contributions.md)
