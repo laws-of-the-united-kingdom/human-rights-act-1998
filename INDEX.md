@@ -43,7 +43,6 @@
 - [Definitions](other/Schedule-2-crossheading-definitions.md)
 - [Calculating periods](other/Schedule-2-crossheading-calculating-periods.md)
 - [SCHEDULE 3 PART I Part II · Derogation and Reservation DEROGATION Reservation](other/Schedule-3.md)
-- [Schedule 3, Part I, crossheading united kingdoms derogation from article 51](other/Schedule-3-Part-I-crossheading-united-kingdoms-derogation-from-article-51.md)
 - [SCHEDULE 4 · Judicial Pensions](other/Schedule-4.md)
 - [Duty to make orders about pensions](other/Schedule-4-crossheading-duty-to-make-orders-about-pensions.md)
 - [Contributions](other/Schedule-4-crossheading-contributions.md)
