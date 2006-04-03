@@ -31,3 +31,23 @@ f a county court judge of Northern Ireland is not to count as such for the purpo
 6 Schedule 4 makes provision about judicial pensions in relation to the holder of a judicial office who serves as a judge of the Court.
 
 7 The Lord Chancellor or the Secretary of State may by order make such transitional provision (including, in particular, provision for a temporary increase in the maximum number of judges) as he considers appropriate in relation to any holder of a judicial office who has completed his service as a judge of the Court.
+
+7A The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—
+
+a before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;
+
+b before making the order, that person must consult the Lord Chief Justice of England and Wales.
+
+7B The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—
+
+a before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;
+
+b before making the order, that person must consult the Lord Chief Justice of Northern Ireland.
+
+7C The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.
+
+7D The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—
+
+a the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;
+
+b a Lord Justice of Appeal (as defined in section 88 of that Act).
