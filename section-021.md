@@ -36,7 +36,7 @@ made under section 38(1)(a) of the Northern Ireland Constitution Act 1973 or the
 
 amending an Act of a kind mentioned in paragraph (a), (b) or (c);
 
-and includes an order or other instrument made under primary legislation (otherwise than by the National Assembly for Wales, a member of the Scottish Executive, a Northern Ireland Minister or a Northern Ireland department) to the extent to which it operates to bring one or more provisions of that legislation into force or amends any primary legislation;
+and includes an order or other instrument made under primary legislation (otherwise than by the Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government, a member of the Scottish Executive, a Northern Ireland Minister or a Northern Ireland department) to the extent to which it operates to bring one or more provisions of that legislation into force or amends any primary legislation;
 
 “the First Protocol” means the protocol to the Convention agreed at Paris on 20th March 1952;
 
@@ -60,6 +60,10 @@ amending an Act of a kind mentioned in the definition of primary legislation;
 
 Act of the Scottish Parliament;
 
+Measure of the National Assembly for Wales;
+
+Act of the National Assembly for Wales;
+
 Act of the Parliament of Northern Ireland;
 
 Measure of the Assembly established under section 1 of the Northern Ireland Assembly Act 1973;
@@ -70,7 +74,7 @@ order, rules, regulations, scheme, warrant, byelaw or other instrument made unde
 
 order, rules, regulations, scheme, warrant, byelaw or other instrument made under legislation mentioned in paragraph (b), (c), (d) or (e) or made under an Order in Council applying only to Northern Ireland;
 
-order, rules, regulations, scheme, warrant, byelaw or other instrument made by a member of the Scottish Executive, a Northern Ireland Minister or a Northern Ireland department in exercise of prerogative or other executive functions of Her Majesty which are exercisable by such a person on behalf of Her Majesty;
+order, rules, regulations, scheme, warrant, byelaw or other instrument made by a member of the Scottish Executive , Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government, a Northern Ireland Minister or a Northern Ireland department in exercise of prerogative or other executive functions of Her Majesty which are exercisable by such a person on behalf of Her Majesty;
 
 “transferred matters” has the same meaning as in the Northern Ireland Act 1998; and
 
