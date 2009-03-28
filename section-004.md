@@ -20,7 +20,7 @@ a the House of Lords;
 
 b the Judicial Committee of the Privy Council;
 
-c the Courts-Martial Appeal Court ;
+c the Court Martial Appeal Court ;
 
 d in Scotland, the High Court of Justiciary sitting otherwise than as a trial court or the Court of Session;
 

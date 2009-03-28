@@ -20,6 +20,6 @@ is entitled, on giving notice in accordance with rules of court, to be joined as
 
 5 In subsection (4)—
 
-“criminal proceedings” includes all proceedings before the Courts-Martial Appeal Court; and
+“criminal proceedings” includes all proceedings before the Court Martial Appeal Court; and
 
 “leave” means leave granted by the court making the declaration of incompatibility or by the House of Lords.
