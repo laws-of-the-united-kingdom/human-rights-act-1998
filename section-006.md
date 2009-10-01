@@ -16,7 +16,7 @@ b any person certain of whose functions are functions of a public nature,
 
 but does not include either House of Parliament or a person exercising functions in connection with proceedings in Parliament.
 
-4 In subsection (3) “Parliament” does not include the House of Lords in its judicial capacity.
+4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 5 In relation to a particular act, a person is not a public authority by virtue only of subsection (3)(b) if the nature of the act is private.
 

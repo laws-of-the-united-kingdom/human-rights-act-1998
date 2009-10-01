@@ -16,10 +16,10 @@ is entitled, on giving notice in accordance with rules of court, to be joined as
 
 3 Notice under subsection (2) may be given at any time during the proceedings.
 
-4 A person who has been made a party to criminal proceedings (other than in Scotland) as the result of a notice under subsection (2) may, with leave, appeal to the House of Lords against any declaration of incompatibility made in the proceedings.
+4 A person who has been made a party to criminal proceedings (other than in Scotland) as the result of a notice under subsection (2) may, with leave, appeal to the Supreme Court against any declaration of incompatibility made in the proceedings.
 
 5 In subsection (4)—
 
 “criminal proceedings” includes all proceedings before the Court Martial Appeal Court; and
 
-“leave” means leave granted by the court making the declaration of incompatibility or by the House of Lords.
+“leave” means leave granted by the court making the declaration of incompatibility or by the Supreme Court

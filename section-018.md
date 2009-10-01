@@ -14,11 +14,11 @@ c Lord Justice of Appeal, judge of the High Court or county court judge, in Nort
 
 4 In respect of any period during which he is a judge of the Court—
 
-a a Lord Justice of Appeal or Justice of the High Court is not to count as a judge of the relevant court for the purposes of section 2(1) or 4(1) of the Supreme Court Act 1981 (maximum number of judges) nor as a judge of the Supreme Court for the purposes of section 12(1) to (6) of that Act (salaries etc.);
+a a Lord Justice of Appeal or Justice of the High Court is not to count as a judge of the relevant court for the purposes of section 2(1) or 4(1) of the Senior Courts Act 1981(maximum number of judges) nor as a judge of the Senior Courts for the purposes of section 12(1) to (6) of that Act (salaries etc.);
 
 b a judge of the Court of Session is not to count as a judge of that court for the purposes of section 1(1) of the Court of Session Act 1988 (maximum number of judges) or of section 9(1)(c) of the Administration of Justice Act 1973 (“the 1973 Act”) (salaries etc.);
 
-c a Lord Justice of Appeal or judge of the High Court in Northern Ireland is not to count as a judge of the relevant court for the purposes of section 2(1) or 3(1) of the Judicature (Northern Ireland) Act 1978 (maximum number of judges) nor as a judge of the Supreme Court of Northern Ireland for the purposes of section 9(1)(d) of the 1973 Act (salaries etc.);
+c a Lord Justice of Appeal or judge of the High Court in Northern Ireland is not to count as a judge of the relevant court for the purposes of section 2(1) or 3(1) of the Judicature (Northern Ireland) Act 1978 (maximum number of judges) nor as a judge of the Court of Judicature of Northern Ireland for the purposes of section 9(1)(d) of the 1973 Act (salaries etc.);
 
 d a Circuit judge is not to count as such for the purposes of section 18 of the Courts Act 1971 (salaries etc.);
 

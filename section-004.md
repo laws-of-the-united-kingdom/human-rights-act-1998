@@ -16,7 +16,7 @@ it may make a declaration of that incompatibility.
 
 5 In this section “court” means—
 
-a the House of Lords;
+a the Supreme Court;
 
 b the Judicial Committee of the Privy Council;
 
