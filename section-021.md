@@ -86,4 +86,4 @@ order, rules, regulations, scheme, warrant, byelaw or other instrument made by a
 
 4 The references in section 2(1) to a report or decision of the Commission or a decision of the Committee of Ministers include references to a report or decision made as provided by paragraphs 3, 4 and 6 of Article 5 of the Eleventh Protocol (transitional provisions).
 
-5 Any liability under the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957 to suffer death for an offence is replaced by a liability to imprisonment for life or any less punishment authorised by those Acts; and those Acts shall accordingly have effect with the necessary modifications.
+5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .

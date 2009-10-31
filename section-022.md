@@ -12,4 +12,4 @@
 
 6 This Act extends to Northern Ireland.
 
-7 Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends.
+7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
