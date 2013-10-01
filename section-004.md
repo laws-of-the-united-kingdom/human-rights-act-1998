@@ -26,7 +26,7 @@ d in Scotland, the High Court of Justiciary sitting otherwise than as a trial co
 
 e in England and Wales or Northern Ireland, the High Court or the Court of Appeal.
 
-f the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court.
+f the Court of Protection, in any matter being dealt with by the President of the Family Division, the Chancellor of the High Court or a puisne judge of the High Court.
 
 6 A declaration under this section (“a declaration of incompatibility”)—
 
