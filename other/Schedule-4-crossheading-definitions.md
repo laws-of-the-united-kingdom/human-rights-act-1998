@@ -20,6 +20,8 @@ the Sheriffs’ Pensions (Scotland) Act 1961;
 
 the Judicial Pensions Act 1981; or
 
-the Judicial Pensions and Retirement Act 1993; and
+the Judicial Pensions and Retirement Act 1993;
+
+the Public Service Pensions Act 2013; and
 
 “pensions order” means an order made under paragraph 1.
