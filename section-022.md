@@ -8,6 +8,8 @@
 
 4 Paragraph (b) of subsection (1) of section 7 applies to proceedings brought by or at the instigation of a public authority whenever the act in question took place; but otherwise that subsection does not apply to an act taking place before the coming into force of that section.
 
+4A Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.
+
 5 This Act binds the Crown.
 
 6 This Act extends to Northern Ireland.
