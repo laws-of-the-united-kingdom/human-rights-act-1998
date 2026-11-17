@@ -12,9 +12,11 @@ c in such other forum as may be prescribed by rules.
 
 3 In proceedings under this Act in respect of a judicial act done in good faith, damages may not be awarded otherwise than—
 
-a to compensate a person to the extent required by Article 5(5) of the Convention, or
+a to compensate a person to the extent required by Article 5(5) of the Convention, ...
 
-b to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long.
+b to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long , or
+
+c to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article.
 
 4 An award of damages permitted by subsection (3) is to be made against the Crown; but no award may be made unless the appropriate person, if not a party to the proceedings, is joined.
 
